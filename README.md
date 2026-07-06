@@ -2,8 +2,6 @@
 
 [Blog | 博客](https://iknow.fun)
 
-[Running | 跑步](https://run.iknow.fun)
-
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=eished&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/eished)
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=eished&hide=css,html&layout=compact&theme=tokyonight&count_private=false)](https://github.com/eished)
 
