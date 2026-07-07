@@ -45,8 +45,8 @@
 **Mobile App Developer**
 
 <p>
-  <img alt="RN" src="https://img.shields.io/badge/-ReactNative-7D80EF?style=flat-square&logo=react&logoColor=white" />
-  <img alt="expo" src="https://img.shields.io/badge/-Expo-1C2024?style=flat-square&logo=expo&logoColor=white" />
+  <img alt="React Native" src="https://img.shields.io/badge/-React Native-7D80EF?style=flat-square&logo=react&logoColor=white" />
+  <img alt="Expo" src="https://img.shields.io/badge/-Expo-1C2024?style=flat-square&logo=expo&logoColor=white" />
 </p>
 
 **Game Developer**
