@@ -29,6 +29,7 @@
   <img alt="NextJS" src="https://img.shields.io/badge/-NextJS-grey?style=flat-square&logo=nextdotjs&logoColor=white" />
   <img alt="Express" src="https://img.shields.io/badge/-Express-999999?style=flat-square&logo=express&logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-216588?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="Firestore" src="https://img.shields.io/badge/-Firestore-yellow?style=flat-square&logo=firestore&logoColor=white" />
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" />
   <img alt="Prisma" src="https://img.shields.io/badge/-Prisma-263140?style=flat-square&logo=prisma&logoColor=white" />
   <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
@@ -58,6 +59,7 @@
     src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
   <img alt="Nx" src="https://img.shields.io/badge/-Nx-7A6ACD?style=flat-square&logo=nx&logoColor=white" />
+  <img alt="Sentry" src="https://img.shields.io/badge/-Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
 </p>
 
 **Cloud Platform**
