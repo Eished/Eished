@@ -3,7 +3,7 @@
 [Blog | 博客](https://iknow.fun)
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=eished&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/eished)
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=eished&hide=css,html&exclude_repo=fullstack_notes,Eished.github.io,Machine-learning_notes&layout=compact&theme=tokyonight&count_private=ture)](https://github.com/eished)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=eished&hide=css,html&exclude_repo=fullstack_notes,Eished.github.io,Machine-learning_notes&layout=compact&theme=tokyonight&count_private=true)](https://github.com/eished)
 
 
 ### Technology Stack | 技术栈:
