@@ -27,6 +27,7 @@
 <p>
   <img alt="NodeJS" src="https://img.shields.io/badge/-NodeJS-43853d?style=flat-square&logo=Node.js&logoColor=white" />
   <img alt="NextJS" src="https://img.shields.io/badge/-NextJS-grey?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="NestJS" src="https://img.shields.io/badge/-NestJS-ea2845?style=flat-square&logo=nestjs&logoColor=white" />
   <img alt="Express" src="https://img.shields.io/badge/-Express-999999?style=flat-square&logo=express&logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-216588?style=flat-square&logo=postgresql&logoColor=white" />
   <img alt="Firestore" src="https://img.shields.io/badge/-Firestore-yellow?style=flat-square&logo=firestore&logoColor=white" />
